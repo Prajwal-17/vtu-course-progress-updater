@@ -1,0 +1,486 @@
+<?xml version="1.1"?>
+<!-- NOTE: Any NULL bytes in requests and responses are preserved within this output, even though this strictly breaks the XML syntax. If your XML parser rejects the NULL bytes then you will need to remove or replace these bytes before parsing. Alternatively, you can use the option to base64-encode requests and responses. -->
+<!DOCTYPE items [
+<!ELEMENT items (item*)>
+<!ATTLIST items burpVersion CDATA "">
+<!ATTLIST items exportTime CDATA "">
+<!ELEMENT item (time, url, host, port, protocol, method, path, extension, request, status, responselength, mimetype, response, comment)>
+<!ELEMENT time (#PCDATA)>
+<!ELEMENT url (#PCDATA)>
+<!ELEMENT host (#PCDATA)>
+<!ATTLIST host ip CDATA "">
+<!ELEMENT port (#PCDATA)>
+<!ELEMENT protocol (#PCDATA)>
+<!ELEMENT method (#PCDATA)>
+<!ELEMENT path (#PCDATA)>
+<!ELEMENT extension (#PCDATA)>
+<!ELEMENT request (#PCDATA)>
+<!ATTLIST request base64 (true|false) "false">
+<!ELEMENT status (#PCDATA)>
+<!ELEMENT responselength (#PCDATA)>
+<!ELEMENT mimetype (#PCDATA)>
+<!ELEMENT response (#PCDATA)>
+<!ATTLIST response base64 (true|false) "false">
+<!ELEMENT comment (#PCDATA)>
+]>
+<items burpVersion="2025.10.4" exportTime="Thu Apr 23 23:47:28 IST 2026">
+  <item>
+    <time>Thu Apr 23 23:45:59 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/auth/login]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[POST]]></method>
+    <path><![CDATA[/api/v1/auth/login]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[POST /api/v1/auth/login HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2NDc0MywiZXhwIjoxNzc2OTY4MzQzLCJuYmYiOjE3NzY5NjQ3NDMsImp0aSI6IjM1aW85SzQ1T05yZDlrYXUiLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.UF4ItE0DuIsmndBmHF1d8ZPpaFGb3HZEzZIHy85hSoA; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2NDc0NCwiZXhwIjoxNzc4MTc0MzQ0LCJuYmYiOjE3NzY5NjQ3NDQsImp0aSI6IjBwY1J2bElOOTRLSUpidG0iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.PV9QbScLnX2ueWX5D86qGSI18zmh23-E9od3pV17MQE; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968148$j55$l0$h0
+Content-Length: 67
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Accept: application/json
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+Content-Type: application/json
+Sec-Ch-Ua-Mobile: ?0
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Origin: https://online.vtu.ac.in
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/auth/login?returnTo=%2Fstudent%2Flearning%2F1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+{"email":"prajwalkreddy17@gmail.com","password":"kalashnikov@1702"}]]></request>
+    <status>200</status>
+    <responselength>1518</responselength>
+    <mimetype>JSON</mimetype>
+    <response base64="false"><![CDATA[HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 23 Apr 2026 18:16:06 GMT
+Content-Type: application/json
+Connection: keep-alive
+Cache-Control: private, must-revalidate
+pragma: no-cache
+expires: -1
+Access-Control-Allow-Origin: https://online.vtu.ac.in
+Vary: Origin
+Access-Control-Allow-Credentials: true
+Set-Cookie: access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; expires=Thu, 23 Apr 2026 19:16:06 GMT; Max-Age=3600; path=/; domain=.vtu.ac.in; secure; httponly; samesite=lax
+Set-Cookie: refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; expires=Thu, 07 May 2026 18:16:06 GMT; Max-Age=1209600; path=/; domain=.vtu.ac.in; secure; httponly; samesite=lax
+Content-Length: 199
+
+{"success":true,"code":"SIGNIN_SUCCESS","message":"Login successful!","data":{"id":70234,"name":"Prajwal K","role_id":3},"errors":[],"meta":{"version":"v1","server_time":"2026-04-23T23:46:06+05:30"}}]]></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:06 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/auth/user]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/auth/user]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/auth/user HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968148$j55$l0$h0; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Accept: application/json
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Sec-Ch-Ua-Mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/auth/login?returnTo=%2Fstudent%2Flearning%2F1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status>200</status>
+    <responselength>531</responselength>
+    <mimetype>JSON</mimetype>
+    <response base64="false"><![CDATA[HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 23 Apr 2026 18:16:08 GMT
+Content-Type: application/json
+Connection: keep-alive
+Cache-Control: private, must-revalidate
+pragma: no-cache
+expires: -1
+Vary: Origin
+Content-Length: 281
+
+{"success":true,"code":"DATA_FOUND","message":"Data retrieved successfully","data":{"id":70234,"name":"Prajwal K","email":"prajwalkreddy17@gmail.com","mobile":"9844420817","role_id":3,"avatar_url":null},"errors":[],"meta":{"version":"v1","server_time":"2026-04-23T23:46:08+05:30"}}]]></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:08 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/student/profile]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/student/profile]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/student/profile HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968148$j55$l0$h0; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+Sec-Ch-Ua-Mobile: ?0
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Accept: application/json
+Content-Type: application/json
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/auth/login?returnTo=%2Fstudent%2Flearning%2F1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status>200</status>
+    <responselength>2515</responselength>
+    <mimetype>JSON</mimetype>
+    <response base64="false"><![CDATA[HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 23 Apr 2026 18:16:10 GMT
+Content-Type: application/json
+Connection: keep-alive
+Cache-Control: private, must-revalidate
+pragma: no-cache
+expires: -1
+Vary: Origin
+Content-Length: 2264
+
+{"success":true,"code":"DATA_FOUND","message":"Data retrieved successfully","data":{"id":64586,"user_id":70234,"usn":"1BI22VL034","gender":1,"dob":"2004-02-17","country_id":1,"state_id":1,"city_id":29,"address":"#47, Rukimini Nagar","pincode":"560073","latitude":null,"longitude":null,"college_id":63,"branch_id":7,"batch_id":10,"domain_id":null,"degree":"UG","semester":8,"is_sc_st":0,"sc_st_proof":null,"is_pwd":0,"pwd_proof":null,"passport_size_photo":"uploads\/users\/70234\/passport-size-photo_1776952031.jpg","id_card":"uploads\/users\/70234\/id-card_1776952031.jpg","signature":"uploads\/users\/70234\/signature_1776952031.jpg","sem1_sgpa":null,"sem2_sgpa":null,"sem3_sgpa":null,"sem4_sgpa":null,"cgpa":"0.00","sem1_marks_card":null,"sem2_marks_card":null,"sem3_marks_card":null,"sem4_marks_card":null,"sc_st_status":0,"pwd_status":0,"user_type":1,"completion":{"profile_percentage":100,"mandatory_complete":true,"details":{"type_detected":"Student (UG)","mandatory_filled":14,"mandatory_total":14,"optional_filled":4,"optional_total":6,"missing_fields":[]}},"user":{"id":70234,"name":"Prajwal K","email":"prajwalkreddy17@gmail.com","mobile":"9844420817","avatar_path":null},"college":{"id":63,"name":"Bangalore Institute of Technology"},"branch":{"id":7,"name":"Electronics Engineering (VLSI Design and Technology) (VL)"},"batch":{"id":10,"name":"22nd batch with USN XXX22XXXXX (regular)"},"domain":null,"country":{"id":1,"name":"India"},"state":{"id":1,"name":"Karnataka"},"city":{"id":29,"name":"Bengaluru Urban"},"avatar_url":null,"passport_size_photo_url":"https:\/\/online.vtu.ac.in\/api\/v1\/file\/view\/uploads\/users\/70234\/passport-size-photo_1776952031.jpg?expires=1776968470&signature=7e534a9badf13e15a72f62b1b40aade0158bf22aa820a4291c79b2fd85b6b084","id_card_url":"https:\/\/online.vtu.ac.in\/api\/v1\/file\/view\/uploads\/users\/70234\/id-card_1776952031.jpg?expires=1776968470&signature=927d019326eed5b1d39dfdb2fc2eef3d8a74a22e1726d201bc371d1b575462bb","signature_url":"https:\/\/online.vtu.ac.in\/api\/v1\/file\/view\/uploads\/users\/70234\/signature_1776952031.jpg?expires=1776968470&signature=b8341d3579bdd9933cd31c653301ea482bb4fd90aa86b5633534890b79761c25"},"errors":[],"meta":{"version":"v1","server_time":"2026-04-23T23:46:10+05:30"}}]]></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:10 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/student/profile]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/student/profile]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/student/profile HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968148$j55$l0$h0; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+Sec-Ch-Ua-Mobile: ?0
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Accept: application/json
+Content-Type: application/json
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status>200</status>
+    <responselength>2515</responselength>
+    <mimetype>JSON</mimetype>
+    <response base64="false"><![CDATA[HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 23 Apr 2026 18:16:11 GMT
+Content-Type: application/json
+Connection: keep-alive
+Cache-Control: private, must-revalidate
+pragma: no-cache
+expires: -1
+Vary: Origin
+Content-Length: 2264
+
+{"success":true,"code":"DATA_FOUND","message":"Data retrieved successfully","data":{"id":64586,"user_id":70234,"usn":"1BI22VL034","gender":1,"dob":"2004-02-17","country_id":1,"state_id":1,"city_id":29,"address":"#47, Rukimini Nagar","pincode":"560073","latitude":null,"longitude":null,"college_id":63,"branch_id":7,"batch_id":10,"domain_id":null,"degree":"UG","semester":8,"is_sc_st":0,"sc_st_proof":null,"is_pwd":0,"pwd_proof":null,"passport_size_photo":"uploads\/users\/70234\/passport-size-photo_1776952031.jpg","id_card":"uploads\/users\/70234\/id-card_1776952031.jpg","signature":"uploads\/users\/70234\/signature_1776952031.jpg","sem1_sgpa":null,"sem2_sgpa":null,"sem3_sgpa":null,"sem4_sgpa":null,"cgpa":"0.00","sem1_marks_card":null,"sem2_marks_card":null,"sem3_marks_card":null,"sem4_marks_card":null,"sc_st_status":0,"pwd_status":0,"user_type":1,"completion":{"profile_percentage":100,"mandatory_complete":true,"details":{"type_detected":"Student (UG)","mandatory_filled":14,"mandatory_total":14,"optional_filled":4,"optional_total":6,"missing_fields":[]}},"user":{"id":70234,"name":"Prajwal K","email":"prajwalkreddy17@gmail.com","mobile":"9844420817","avatar_path":null},"college":{"id":63,"name":"Bangalore Institute of Technology"},"branch":{"id":7,"name":"Electronics Engineering (VLSI Design and Technology) (VL)"},"batch":{"id":10,"name":"22nd batch with USN XXX22XXXXX (regular)"},"domain":null,"country":{"id":1,"name":"India"},"state":{"id":1,"name":"Karnataka"},"city":{"id":29,"name":"Bengaluru Urban"},"avatar_url":null,"passport_size_photo_url":"https:\/\/online.vtu.ac.in\/api\/v1\/file\/view\/uploads\/users\/70234\/passport-size-photo_1776952031.jpg?expires=1776968471&signature=345ff1b8b738b240696698ec7373407ec9d8f70017756f4f44a348b710c6da9f","id_card_url":"https:\/\/online.vtu.ac.in\/api\/v1\/file\/view\/uploads\/users\/70234\/id-card_1776952031.jpg?expires=1776968471&signature=7137d492fc1ec7e1495ca05e324a9a0a14fbd359189c296110a25fe93d2ceef4","signature_url":"https:\/\/online.vtu.ac.in\/api\/v1\/file\/view\/uploads\/users\/70234\/signature_1776952031.jpg?expires=1776968471&signature=358f3ef27364602f2564e49ea3994466c16356de57d8e7a33af6d6f48255fa45"},"errors":[],"meta":{"version":"v1","server_time":"2026-04-23T23:46:11+05:30"}}]]></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/student/my-courses/1-municipal-solid-waste-management/reviews]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/student/my-courses/1-municipal-solid-waste-management/reviews]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/student/my-courses/1-municipal-solid-waste-management/reviews HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+Sec-Ch-Ua-Mobile: ?0
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Accept: application/json
+Content-Type: application/json
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/student/my-courses/1-municipal-solid-waste-management/discussions]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/student/my-courses/1-municipal-solid-waste-management/discussions]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/student/my-courses/1-municipal-solid-waste-management/discussions HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+Sec-Ch-Ua-Mobile: ?0
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Accept: application/json
+Content-Type: application/json
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/student/my-courses/1-municipal-solid-waste-management/exams]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/student/my-courses/1-municipal-solid-waste-management/exams]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/student/my-courses/1-municipal-solid-waste-management/exams HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+Sec-Ch-Ua-Mobile: ?0
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Accept: application/json
+Content-Type: application/json
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/student/my-courses/1-municipal-solid-waste-management/assignments]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/student/my-courses/1-municipal-solid-waste-management/assignments]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/student/my-courses/1-municipal-solid-waste-management/assignments HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+Sec-Ch-Ua-Mobile: ?0
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Accept: application/json
+Content-Type: application/json
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/categories/parent]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/categories/parent]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/categories/parent HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Accept: application/json
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Sec-Ch-Ua-Mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/student/my-courses/1-municipal-solid-waste-management]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/student/my-courses/1-municipal-solid-waste-management]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/student/my-courses/1-municipal-solid-waste-management HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Accept: application/json
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Sec-Ch-Ua-Mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/course-exams]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/course-exams]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/course-exams HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Accept: application/json
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Sec-Ch-Ua-Mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+  <item>
+    <time>Thu Apr 23 23:46:11 IST 2026</time>
+    <url><![CDATA[https://online.vtu.ac.in/api/v1/application-forms]]></url>
+    <host ip="34.14.151.209">online.vtu.ac.in</host>
+    <port>443</port>
+    <protocol>https</protocol>
+    <method><![CDATA[GET]]></method>
+    <path><![CDATA[/api/v1/application-forms]]></path>
+    <extension>null</extension>
+    <request base64="false"><![CDATA[GET /api/v1/application-forms HTTP/1.1
+Host: online.vtu.ac.in
+Cookie: _ga=GA1.1.1400521034.1776964723; access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NSwiZXhwIjoxNzc2OTcxNzY1LCJuYmYiOjE3NzY5NjgxNjUsImp0aSI6IkJBVUhxdnFTY0ZuZmdhcW4iLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.t0Kf2kXvwZTkMj3_Hoc0gPsBEYgbyHeAk01umC0xmRY; refresh_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vb25saW5lLnZ0dS5hYy5pbi9hcGkvdjEvYXV0aC9sb2dpbiIsImlhdCI6MTc3Njk2ODE2NiwiZXhwIjoxNzc4MTc3NzY2LCJuYmYiOjE3NzY5NjgxNjYsImp0aSI6ImRtQ0hDM0lMUmFKOW5KVGciLCJzdWIiOiI3MDIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJ0eXBlIjoicmVmcmVzaCJ9.8Jrqw_WAfyJiuHWmkFLyA-XAVKVcGz3E9AgehIHS4XI; _ga_VHGBNTN9JW=GS2.1.s1776964722$o1$g1$t1776968171$j32$l0$h0
+Sec-Ch-Ua-Platform: "Linux"
+Accept-Language: en-US,en;q=0.9
+Accept: application/json
+Sec-Ch-Ua: "Not_A Brand";v="99", "Chromium";v="142"
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Sec-Ch-Ua-Mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://online.vtu.ac.in/student/learning/1-municipal-solid-waste-management
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+Connection: keep-alive
+
+]]></request>
+    <status></status>
+    <responselength></responselength>
+    <mimetype></mimetype>
+    <response base64="false"></response>
+    <comment></comment>
+  </item>
+</items>

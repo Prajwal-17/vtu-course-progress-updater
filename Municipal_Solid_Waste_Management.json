@@ -1,0 +1,344 @@
+{
+  "success": true,
+  "code": "DATA_FOUND",
+  "message": "Data retrieved successfully",
+  "data": {
+    "id": 232,
+    "title": "Municipal Solid Waste Management",
+    "slug": "1-municipal-solid-waste-management",
+    "image_url": "",
+    "cover_url": "",
+    "course_type": null,
+    "total_lessons": 12,
+    "total_lectures": 43,
+    "total_duration": 0,
+    "total_quizzes": 0,
+    "total_resources": 0,
+    "total_assignments": 0,
+    "progress_bar": "9.00",
+    "resources": [],
+    "assignments": [],
+    "video_setup": {
+      "source_type": null,
+      "source_label": "None",
+      "is_external": false,
+      "video_id": null,
+      "video_url": null
+    },
+    "lessons": [
+      {
+        "id": 107,
+        "name": "Module 1 : Evolution, Souces, Types and Generation of Solid Waste",
+        "total_lectures": 6,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 495,
+            "title": "Lec 1: Introduction to solid waste",
+            "is_completed": true
+          },
+          {
+            "id": 496,
+            "title": "Lec 2: Functional elements",
+            "is_completed": true
+          },
+          {
+            "id": 497,
+            "title": "Lec 3: Types and sources of solid waste",
+            "is_completed": true
+          },
+          {
+            "id": 498,
+            "title": "Lec 4: Sampling and characteristics",
+            "is_completed": false
+          },
+          {
+            "id": 499,
+            "title": "Lec 5: Estimation of solid waste quantity",
+            "is_completed": true
+          },
+          {
+            "id": 500,
+            "title": "Lec 6: Factors affecting solid waste generation rate",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "Module 2: Waste Handling, Storage, Processing and Types of Collection of Solid Waste",
+        "total_lectures": 4,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 501,
+            "title": "Lec 7: Handling, separation and storage at source",
+            "is_completed": false
+          },
+          {
+            "id": 502,
+            "title": "Lec 8: Processing at source",
+            "is_completed": false
+          },
+          {
+            "id": 503,
+            "title": "Lec 9: Primary collection",
+            "is_completed": false
+          },
+          {
+            "id": 504,
+            "title": "Lec 10: Types of collection system",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "Module 3 : Analysis of Solid Waste Collection System and Types of Transfer Station",
+        "total_lectures": 4,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 505,
+            "title": "Lec 11: Analysis of collection system (Part I)",
+            "is_completed": false
+          },
+          {
+            "id": 506,
+            "title": "Lec 12: Analysis of collection system (Part II)",
+            "is_completed": false
+          },
+          {
+            "id": 507,
+            "title": "Lec 13: Analysis of collection system (Part III)",
+            "is_completed": false
+          },
+          {
+            "id": 508,
+            "title": "Lec 14: Need and types of transfer station",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "Week 4: Solid Waste Transport Means, Methods, Separation and Processing",
+        "total_lectures": 4,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 509,
+            "title": "Lecture 15: Transport means and methods",
+            "is_completed": false
+          },
+          {
+            "id": 510,
+            "title": "Lecture 16: Unit operation for component separation",
+            "is_completed": false
+          },
+          {
+            "id": 511,
+            "title": "Lecture 17: Material recovery facilities (MRF)",
+            "is_completed": false
+          },
+          {
+            "id": 512,
+            "title": "Lecture 18: Recycling of dry waste components",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "Week 5: Incineration",
+        "total_lectures": 5,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 513,
+            "title": "Lecture 19: Waste as a fuel",
+            "is_completed": false
+          },
+          {
+            "id": 514,
+            "title": "Lecture 20: Incineration\/Combustion",
+            "is_completed": false
+          },
+          {
+            "id": 515,
+            "title": "Lecture 21: Flue gas characteristics and treatment",
+            "is_completed": false
+          },
+          {
+            "id": 516,
+            "title": "Lecture 22: Solid residue generation, characterization and treatment",
+            "is_completed": false
+          },
+          {
+            "id": 517,
+            "title": "Lecture 23: Waste-to-energy (WtE) plants (case studies) pyrolysis and gasification",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "Week 6: Composting - I",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 518,
+            "title": "Lecture 24: Definition and phases of composting",
+            "is_completed": false
+          },
+          {
+            "id": 519,
+            "title": "Lecture 25: Factors affecting composting process",
+            "is_completed": false
+          },
+          {
+            "id": 520,
+            "title": "Lecture 26: Types of composting - I",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "name": "Week 7: Composting - II",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 521,
+            "title": "Lecture 27: Types of composting - II",
+            "is_completed": false
+          },
+          {
+            "id": 522,
+            "title": "Lecture 28: Compost quality",
+            "is_completed": false
+          },
+          {
+            "id": 523,
+            "title": "Lecture 29: Vermicomposting",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "name": "Week 8: Anaerobic Digestion",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 524,
+            "title": "Lecture 30: Definition, stages and factors affecting anaerobic digestion",
+            "is_completed": false
+          },
+          {
+            "id": 525,
+            "title": "Lecture 31: Pretreatment and co-digestion for enhancement of biogas production",
+            "is_completed": false
+          },
+          {
+            "id": 526,
+            "title": "Lecture 32: Types of biogas digesters",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 115,
+        "name": "Week 9: Landfill - I",
+        "total_lectures": 2,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 527,
+            "title": "Lecture 33: Site selection and types of landfill",
+            "is_completed": false
+          },
+          {
+            "id": 528,
+            "title": "Lecture 34: Leachate collection and treatment",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 116,
+        "name": "Week 10: Landfill - II",
+        "total_lectures": 2,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 529,
+            "title": "Lecture 35: Landfill gas collection and treatment",
+            "is_completed": false
+          },
+          {
+            "id": 530,
+            "title": "Lecture 36: Design of landfill & Bio-minning of old dumpsite",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 117,
+        "name": "Week 11: Special Waste and Integrated Solid Waste Management",
+        "total_lectures": 4,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 531,
+            "title": "Lecture 37: Construction and demolition waste",
+            "is_completed": false
+          },
+          {
+            "id": 532,
+            "title": "Lecture 38: Management of bio-mediacal, e-waste and inert waste",
+            "is_completed": false
+          },
+          {
+            "id": 533,
+            "title": "Lecture 39: Integrated solid waste management (ISWM)",
+            "is_completed": false
+          },
+          {
+            "id": 534,
+            "title": "Lecture 40: Municipal solid waste management rules",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 118,
+        "name": "Week 12: Finance and PPP Related to Solid Waste Management",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 535,
+            "title": "Lecture 41: Financing in MSWM projects",
+            "is_completed": false
+          },
+          {
+            "id": 536,
+            "title": "Lecture 42: Public-Private-Partnership (PPP)",
+            "is_completed": false
+          },
+          {
+            "id": 537,
+            "title": "Lecture 43: Public-Private-Partnership (PPP) in MSWM projects",
+            "is_completed": false
+          }
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "meta": { "version": "v1", "server_time": "2026-04-24T01:02:03+05:30" }
+}

@@ -1,0 +1,264 @@
+{
+  "success": true,
+  "code": "DATA_FOUND",
+  "message": "Data retrieved successfully",
+  "data": {
+    "id": 109,
+    "title": "Understanding Incubation and Enterprenurship",
+    "slug": "1-understanding-incubation-and-enterprenurship",
+    "image_url": "",
+    "cover_url": "",
+    "course_type": null,
+    "total_lessons": 12,
+    "total_lectures": 27,
+    "total_duration": 0,
+    "total_quizzes": 0,
+    "total_resources": 0,
+    "total_assignments": 0,
+    "progress_bar": "0.00",
+    "resources": [],
+    "assignments": [],
+    "video_setup": {
+      "source_type": null,
+      "source_label": "None",
+      "is_external": false,
+      "video_id": null,
+      "video_url": null
+    },
+    "lessons": [
+      {
+        "id": 961,
+        "name": "week-01",
+        "total_lectures": 1,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4693,
+            "title": "Lecture 1: Introduction to Enterpreneurship",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 963,
+        "name": "week-02",
+        "total_lectures": 1,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4699,
+            "title": "Lecture 2: Hand holding for Entrepreneurship",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 964,
+        "name": "week-03",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4704,
+            "title": "Lecture 3: Methodology for Innovation",
+            "is_completed": false
+          },
+          {
+            "id": 4706,
+            "title": "Lecture 4: Team Building",
+            "is_completed": false
+          },
+          {
+            "id": 4709,
+            "title": "Lecture 5: Problem Statement presentation",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 970,
+        "name": "week-04",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4713,
+            "title": "Lecture 6: IDEAS program DSSE IITB",
+            "is_completed": false
+          },
+          {
+            "id": 4716,
+            "title": "Lecture 7: From Users to Customers: Solar Oven case-study",
+            "is_completed": false
+          },
+          {
+            "id": 4720,
+            "title": "Lecture 8: IITH Student projects: Customer Discovery",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 973,
+        "name": "week-05",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4724,
+            "title": "Lecture 9: Healthcare and Innovation",
+            "is_completed": false
+          },
+          {
+            "id": 4726,
+            "title": "Lecture 10: Med- Tech success Stories",
+            "is_completed": false
+          },
+          {
+            "id": 4727,
+            "title": "Lecture 11: The Innovation Process",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 974,
+        "name": "week-06",
+        "total_lectures": 2,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4728,
+            "title": "Lecture 12: Human Centered Innovation",
+            "is_completed": false
+          },
+          {
+            "id": 4729,
+            "title": "Lecture 13: Creating User Experience Design",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 975,
+        "name": "week-07",
+        "total_lectures": 2,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4730,
+            "title": "Lecture 14: Humanizing Technology",
+            "is_completed": false
+          },
+          {
+            "id": 4731,
+            "title": "Lecture 15: Business Model Canvas",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 977,
+        "name": "week-08",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4732,
+            "title": "Lecture 16: Introduction to SINE Incubator",
+            "is_completed": false
+          },
+          {
+            "id": 4734,
+            "title": "Lecture 17: Lean Model Canvas SINE",
+            "is_completed": false
+          },
+          {
+            "id": 4737,
+            "title": "Lecture 18: Start-up Success Story Atomberg",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 978,
+        "name": "week-09",
+        "total_lectures": 3,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4740,
+            "title": "Lecture 19: itic incubator IITH",
+            "is_completed": false
+          },
+          {
+            "id": 4742,
+            "title": "Lecture 20: Success stories of CfHE",
+            "is_completed": false
+          },
+          {
+            "id": 4745,
+            "title": "Lecture 21: Entrepreneurship : Plan to action",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 980,
+        "name": "week-10",
+        "total_lectures": 4,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4749,
+            "title": "Lecture 22: From Corporate to Entrepreneurship",
+            "is_completed": false
+          },
+          {
+            "id": 4752,
+            "title": "Lecture 23: Creative Ideation",
+            "is_completed": false
+          },
+          {
+            "id": 4756,
+            "title": "Lecture 24: Building Proof of Concept",
+            "is_completed": false
+          },
+          {
+            "id": 4758,
+            "title": "Lecture 25: Network Entrepreneurship",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 983,
+        "name": "week-11",
+        "total_lectures": 1,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4759,
+            "title": "Lecture 26: Start-up Project Presentation 1 (IITH M.Des students)",
+            "is_completed": false
+          }
+        ]
+      },
+      {
+        "id": 985,
+        "name": "week-12",
+        "total_lectures": 1,
+        "video_duration": "0s",
+        "lectures": [
+          {
+            "id": 4763,
+            "title": "Lecture 27: Start-up Project Presentation 2 - (IITH M.Des students)",
+            "is_completed": false
+          }
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "meta": { "version": "v1", "server_time": "2026-04-24T01:04:22+05:30" }
+}
